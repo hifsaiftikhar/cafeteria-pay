@@ -56,7 +56,7 @@ To stop early: `Ctrl+C` — the `KeyboardInterrupt` handler exits cleanly.
 
 ## Configuration
 
-All parameters are defined as constants at the top of `os_project.py` — easy to find and change:
+All parameters are defined as constants at the top of `cafeteria_pay.py` — easy to find and change:
 
 ```python
 NUM_STUDENTS         = 20     # Number of student wallet accounts
