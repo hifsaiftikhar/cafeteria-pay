@@ -1,4 +1,4 @@
-# CafeteriaPay — Real-Time Payment Queue Processing System
+# Cafeteria-Pay — Real-Time Payment Queue Processing System
 
 A multithreaded simulation of a university cafeteria's payment infrastructure, built to demonstrate core Operating Systems concepts: the Producer-Consumer problem, semaphore-based synchronization, mutex locks, priority scheduling, and graceful thread shutdown.
 
