@@ -33,8 +33,8 @@ University cafeterias process dozens of payments simultaneously from multiple PO
 ## Project Structure
 
 ```
-cafeteriapay/
-├── os_project.py   ← Full simulation (single file, no external dependencies)
+cafeteria-pay/
+├── cafeteria_pay.py   ← Full simulation (single file, no external dependencies)
 └── README.md
 ```
 
@@ -45,7 +45,7 @@ cafeteriapay/
 Python 3.7+ required. No external libraries needed — standard library only.
 
 ```bash
-python os_project.py
+python cafeteria_pay.py
 ```
 
 The simulation runs for 30 seconds, then prints a final statistics report.
